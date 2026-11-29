@@ -59,4 +59,20 @@ Key points:
 - Reports ABI/API impact, test and regression risk, relevant architectural risks, positive aspects, and an integration risk score from 0 to 100.
 - Produces a concise review with findings ordered by severity and recommends `APPROVE`, `APPROVE WITH COMMENTS`, or `CHANGES REQUIRED`.
 
+### [Architecture Auditor](.github/agents/architecture-auditor.agent.md)
+
+How to use it:
+
+```
+Realiza una auditoría arquitectónica completa de este repositorio siguiendo todas tus instrucciones.
+
+Analiza el proyecto de forma global y prioriza la identificación de deuda técnica que pueda dificultar su evolución.
+
+No modifiques ningún archivo.
+
+Quiero un informe detallado con hallazgos verificables y una hoja de ruta de refactorización priorizada.
+
+No empieces a refactorizar hasta que haya revisado y aprobado el informe.
+```
+
 See README.md and the files under .github/agents/ for full details.
